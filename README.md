@@ -48,12 +48,10 @@ Built a machine learning model to predict telecom customer churn and identify cu
 Gradient Boosting
 
 - Recall: 85%
----
+- ROC AUC: 0.85
 
 ## Business Insights
 
 - Month-to-month customers churn more.
 - Fiber optic customers show higher churn.
 - Low tenure increases churn risk.
-- ROC AUC: 0.85
-
